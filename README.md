@@ -7,7 +7,7 @@ The flow listens for new form responses, applies logic conditions to evaluate us
 
 ---
 
-## ⚙️ Flow Logic Breakdown
+# ⚙️ Flow Logic Breakdown
 
 1. **Trigger - New Form Response**
    - When a user submits a response through **Microsoft Forms**, the flow is automatically triggered.
@@ -39,7 +39,7 @@ The flow listens for new form responses, applies logic conditions to evaluate us
 
 ---
 
-## 🧰 Tech Stack
+# 🧰 Tech Stack
 
 - 🏗️ Microsoft Power Automate  
 - 📝 Microsoft Forms  
